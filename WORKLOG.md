@@ -5,6 +5,17 @@ Newest entry on top. One entry per working session. Keep it terse: what changed,
 
 ---
 
+## 2026-12-26 — Production shutdown (`chore/shutdown`, D-115)
+
+**Done:** paused both Scheduler triggers, then deleted GCP project `role-feed-prod` (service, jobs, images,
+secrets, alerts); restorable for a limited period with `gcloud projects undelete role-feed-prod`. Removed the CI
+deploy job and manual deploy trigger; README marked shut down. Users were not emailed (Hayden's call).
+
+**Open, owner-run:** Neon project deletion, Anthropic/OpenAI/Resend key revocation, Cloudflare DNS and
+auto-renew, and the separate `rolefeed-testing` GCP project (holds only a Google OAuth client).
+
+---
+
 ## 2026-10-13 — Model version bump: Haiku 5.5 + Luna 6 (`chore/model-bump-haiku55-luna6`, D-114)
 
 **Routes:** extraction `claude-haiku-4-5 → claude-haiku-5-5`, matching `gpt-5.6-luna → gpt-6-luna`

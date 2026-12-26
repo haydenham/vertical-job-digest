@@ -3133,3 +3133,8 @@ release adds the price. No pricing overlay is added (D-090). Rollback is a route
 (`VJA_EXTRACT_MODEL`; `MATCH_MODEL_ROUTE` in `ship.sh`). Discovery's priced 5.6 allowlist is untouched.
 
 References D-090, D-093, D-112, D-023.
+
+### D-115 · Ops · Production is shut down; auto-deploy removed · accepted · 2026-12-26
+The project is retired. GCP project `role-feed-prod` was deleted and the CI `deploy` job removed (supersedes
+D-068); the CI test gates stay. Neon, provider keys, Resend and DNS are closed by hand by the owner.
+**Why:** Hayden decided to take the project down.
