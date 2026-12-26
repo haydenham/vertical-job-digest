@@ -6,15 +6,11 @@ new/closed roles with an LLM-written, reasoned match against the user's résumé
 
 Not a live chat agent. Not a horizontal job board. **The diff is the product.**
 
-> ## Status: **live in production** at **[role-feed.com](https://role-feed.com)** — public beta.
+> ## Status: **shut down** (2026-12-26).
 >
-> Shipped 2026-07-28. Real users are signed up, receiving digests, and reading the dashboard.
-> Four verticals are configured, **167 employers curated / 115 on a supported ATS fetcher**, and the
-> pipeline runs every four hours against Postgres on Neon behind Cloud Run. Anyone can browse the
-> live job universe without an account at **[role-feed.com/demo](https://role-feed.com/demo)**.
->
-> Current release: **[Update 1.1](docs/updates/1.1.md)** — the funnel update.
-> The codebase is `vja`; the user-facing brand is **Rolefeed**.
+> Rolefeed ran in production from 2026-07-28 to 2026-12-26. The hosted site, pipeline and digest are
+> offline; this repository is kept as a record. Descriptions below of the live system are historical.
+> The codebase is `vja`; the user-facing brand was **Rolefeed**.
 
 ## What a user gets
 
